@@ -58,6 +58,9 @@ int main() {
 						std::cout << "New balance: " << acc.getBalance() << std::endl;
 					}
 				}
+				else {
+					std::cout << "Account not found." << std::endl;
+				}
 			}
 			
 			break;
@@ -81,6 +84,9 @@ int main() {
 					}
 				} //I have a problem with withdraw, it's when I put a "-" behind a character, it goes on for an infinite loop
 				//it doesn't happen when it's in front, like -5, only when it's like 5- and I don't know how to fix that
+				else {
+					std::cout << "Account not found." << std::endl;
+				}
 			}
 			break;
 		case 4:
@@ -106,6 +112,9 @@ int main() {
 					std::cin >> newName;
 					acc.setAccountHolderName(newName);
 				} //it changes the name
+				else {
+					std::cout << "Account not found." << std::endl;
+				}
 			}
 			break;
 		case 6:
